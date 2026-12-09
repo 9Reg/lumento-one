@@ -44,7 +44,8 @@ Table 2.1. All rows CONFIRMED unless stated. "More" = FAQ anchor on `one-faq.htm
 
 | id | What | Limit | More | Code |
 |---|---|---|---|---|
-| one-nas | NAS needed | An Asustor NAS running ADM 5.1.0 or newer. Builds for x86-64 and arm64. | #arm | `packaging/config.x86-64.json:12`, `config.arm64.json:11-12` |
+| one-nas | NAS needed | An Asustor NAS running ADM 5.1.0 or newer. Runs on x86-64 models (Intel and AMD) only. | | `packaging/config.x86-64.json:12`; no arm64 package in release 1 (owner, 2026-12-04: ADM arm64 kernels lack `mount_setattr`, `SO_PEERPIDFD`, Landlock) |
+| one-fs | File systems | Works on Btrfs and ext4 volumes; on Btrfs it reads the disks less. | | Owner ruling DISK-WEAR, 2026-11-28 |
 | one-ports | Network ports | ONE uses ports 20904 (HTTP) and 20907 (HTTPS). Another app on the same ports will clash. | | `cmd/lumento/config.go:151-152` |
 | one-folders | Library folders | Up to 100 folders. A curator adds them from a picker in Settings. | #folders | `internal/library/config.go:67`, `:396`; `settings.tmpl:86` |
 | one-folder-rules | Where a folder can be | Inside a share (for example `/volume1/Photos/...`). Not a whole volume, not ADM's system folders, not another person's home folder. | #folders | `rootpolicy.go:45`, `:129`, `:136-140` |
