@@ -2,7 +2,7 @@
   "schema_version": 1,
   "demo_server_name": "Demo NAS",
   "archive_location_name": "Demo Archive",
-  "pairing_code": "1234",
+  "pairing_code": "123456",
   "report_footer": "Verified by lumento STORE — demo instance. No real files were ever transferred.",
   "assets": [
     {
