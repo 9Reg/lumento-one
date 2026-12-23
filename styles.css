@@ -210,6 +210,8 @@ table.compare{width:100%;border-collapse:collapse;font-size:15px;min-width:520px
 .family-strip img{width:46px;height:46px;border-radius:12px;flex:0 0 auto}
 .family-strip span{font-size:14px;color:var(--ink-soft);display:block}
 .family-strip strong{font-weight:600;display:block}
+/* wide screens: all entries in one row, four or five */
+@media(min-width:1001px){.family-strip{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:1fr}.family-strip a{gap:10px;padding:14px 12px}}
 
 
 
